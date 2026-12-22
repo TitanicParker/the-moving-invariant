@@ -1,5 +1,7 @@
 # The Moving Invariant
 
+Part of the [shared reservoir of Fiche Ceathar and its associated works](https://github.com/TitanicParker/fiche-ceathar/blob/main/RESERVOIR.md).
+
 **What survives when expression changes?**
 
 A public research laboratory on the invariance of completed intelligibility across language, representation, history and machine mediation.
